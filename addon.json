@@ -1,0 +1,12 @@
+{
+	"title"		:	"Words Hurt",
+	"type"		:	"weapon",
+	"tags"		:	["fun"],
+	"ignore"	:	[
+		"*.png",
+		"*.jpg",
+		"*.smd",
+		"*.gma",
+		"*.qc"
+	]
+}

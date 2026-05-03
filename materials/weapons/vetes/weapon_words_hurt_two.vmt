@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "weapons/vetes/weapon_words_hurt"
+    "$translucent" "1"
+}
